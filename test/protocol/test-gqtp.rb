@@ -53,7 +53,7 @@ class TestProtocolGQTP < Test::Unit::TestCase
   end
 
   def teardown_client
-    @client.close {} if @client
+    @client.close if @client
   end
 
   private
